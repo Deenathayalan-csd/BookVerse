@@ -1,0 +1,152 @@
+{
+  "users": [
+    {
+      "id": "2ViHm6ToE8I",
+      "name": "Deenathayalan R",
+      "email": "deena@gmail.com",
+      "password": "$2b$10$NnHfP/kjKrCOIYLic1fXuuuAKQzsGENaXWnLjOs2TxPnedk5UXHcy",
+      "role": "user"
+    },
+    {
+      "id": "MiNi7A8TjwA",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "$2b$10$eLO94M2SVpjLftwlYL6R/.F/xK5Izn9hEeSQ0PxZogd6oKu4upDyW",
+      "role": "admin"
+    },
+    {
+      "id": "tlOgvXdan6U",
+      "name": "adithya t",
+      "email": "adithya@gmail.com",
+      "password": "$2b$10$6n.9n9tbckVaORPr8U6CxO.JKhc7IC2NgOH3BEbuH4h9zEClWbPeG",
+      "role": "user"
+    }
+  ],
+  "books": [
+    {
+      "id": "1",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self Help",
+      "price": 499,
+      "image": "/images/atomic-habits.jpg"
+    },
+    {
+      "id": "2",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "price": 299,
+      "image": "/images/alchemist.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "category": "Finance",
+      "price": 399,
+      "image": "/images/psychology-of-money.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Wings of Fire",
+      "author": "A.P.J. Abdul Kalam",
+      "category": "Biography",
+      "price": 250,
+      "image": "/images/wings-of-fire.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "category": "Finance",
+      "price": 350,
+      "image": "/images/rich-dad-poor-dad.jpg"
+    },
+    {
+      "id": "6",
+      "title": "The Power of Your Subconscious Mind",
+      "author": "Joseph Murphy",
+      "category": "Self Help",
+      "price": 199,
+      "image": "/images/subconscious-mind.jpg"
+    },
+    {
+      "id": "7",
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "category": "Thriller",
+      "price": 450,
+      "image": "/images/silent-patient.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "category": "Self Help",
+      "price": 399,
+      "image": "/images/deep-work.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J.K. Rowling",
+      "category": "Fantasy",
+      "price": 599,
+      "image": "/images/harry-potter.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Technology",
+      "price": 799,
+      "image": "/images/clean-code.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "pGttdbAw8iQ",
+      "userId": "2ViHm6ToE8I",
+      "customerName": "Deenathayalan R",
+      "items": [
+        {
+          "bookId": "1",
+          "title": "Atomic Habits",
+          "price": 499,
+          "quantity": 1
+        },
+        {
+          "bookId": "2",
+          "title": "The Alchemist",
+          "price": 299,
+          "quantity": 1
+        }
+      ],
+      "total": 798,
+      "address": "301,maravapalayam,vellithiruppur,Erode-638314\nTamil Nadu",
+      "paymentMethod": "Cash on Delivery",
+      "status": "Confirmed",
+      "createdAt": "2026-12-30T05:59:47.105Z"
+    },
+    {
+      "id": "zdGalXSZMuE",
+      "userId": "tlOgvXdan6U",
+      "customerName": "adithya t",
+      "items": [
+        {
+          "bookId": "4",
+          "title": "Wings of Fire",
+          "price": 250,
+          "quantity": 1
+        }
+      ],
+      "total": 250,
+      "address": "Anthiyur,Erode-638314\nTamil Nadu",
+      "paymentMethod": "Cash on Delivery",
+      "status": "Pending",
+      "createdAt": "2026-12-30T06:20:59.062Z"
+    }
+  ]
+  
+}
